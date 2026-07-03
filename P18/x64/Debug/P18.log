@@ -1,0 +1,4 @@
+﻿  P18.cpp
+C:\Users\abual\source\repos\ConsoleApplication1\P18\P18.cpp(17,16): warning C4267: 'initializing': conversion from 'size_t' to 'int', possible loss of data
+C:\Users\abual\source\repos\ConsoleApplication1\P18\P18.cpp(32,16): warning C4267: 'initializing': conversion from 'size_t' to 'int', possible loss of data
+  P18.vcxproj -> C:\Users\abual\source\repos\ConsoleApplication1\x64\Debug\P18.exe

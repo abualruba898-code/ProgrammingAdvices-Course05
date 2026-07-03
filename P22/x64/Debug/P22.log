@@ -1,0 +1,3 @@
+﻿  P22.cpp
+C:\Users\abual\source\repos\ConsoleApplication1\P22\P22.cpp(43,18): warning C4101: 'adder': unreferenced local variable
+  P22.vcxproj -> C:\Users\abual\source\repos\ConsoleApplication1\x64\Debug\P22.exe

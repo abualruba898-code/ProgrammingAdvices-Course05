@@ -1,0 +1,5 @@
+﻿C:\Program Files\Microsoft Visual Studio\2022\Community\MSBuild\Microsoft\VC\v170\Microsoft.CppBuild.targets(538,5): warning MSB8028: The intermediate directory (x64\Debug\) contains files shared from another project (day3.vcxproj).  This can lead to incorrect clean and rebuild behavior.
+  day3.cpp
+C:\Users\abual\source\repos\ConsoleApplication1\day3\day3.cpp(24,25): warning C4244: 'initializing': conversion from 'double' to 'int', possible loss of data
+C:\Users\abual\source\repos\ConsoleApplication1\day3\day3.cpp(8,1): warning C4715: 'positiveNumber': not all control paths return a value
+  day3.vcxproj -> C:\Users\abual\source\repos\ConsoleApplication1\x64\Debug\P.3.exe

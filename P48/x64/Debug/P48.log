@@ -1,0 +1,4 @@
+﻿  P48.cpp
+C:\Users\abual\source\repos\ConsoleApplication1\P48\P48.cpp(32,17): warning C4244: '=': conversion from 'float' to 'int', possible loss of data
+C:\Users\abual\source\repos\ConsoleApplication1\P48\P48.cpp(24,1): warning C4715: 'MyABS': not all control paths return a value
+  P48.vcxproj -> C:\Users\abual\source\repos\ConsoleApplication1\x64\Debug\P48.exe

@@ -1,0 +1,357 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\abual\\source\\repos\\ConsoleApplication1\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{1E0E9BA4-EC4C-4A12-AA72-6E09EA161504}|Project_1\\Project_1.vcxproj|C:\\Users\\abual\\source\\repos\\ConsoleApplication1\\Project_1\\Project_1.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{1E0E9BA4-EC4C-4A12-AA72-6E09EA161504}|Project_1\\Project_1.vcxproj|solutionrelative:Project_1\\Project_1.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B6F6262F-53AD-4EE2-9210-98E4B64122DF}|Project_2\\Project_2.vcxproj|C:\\Users\\abual\\source\\repos\\ConsoleApplication1\\Project_2\\Project_2.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{B6F6262F-53AD-4EE2-9210-98E4B64122DF}|Project_2\\Project_2.vcxproj|solutionrelative:Project_2\\Project_2.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{54171538-5028-4BA3-B7D2-EB3C9875A969}|P45\\P45.vcxproj|C:\\Users\\abual\\source\\repos\\ConsoleApplication1\\P45\\P45.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{54171538-5028-4BA3-B7D2-EB3C9875A969}|P45\\P45.vcxproj|solutionrelative:P45\\P45.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{77C7E2A4-B5B7-4764-A077-874B61B465E5}|P46\\P46.vcxproj|C:\\Users\\abual\\source\\repos\\ConsoleApplication1\\P46\\P46.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{77C7E2A4-B5B7-4764-A077-874B61B465E5}|P46\\P46.vcxproj|solutionrelative:P46\\P46.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7E0CCA43-3C00-43EE-9F75-386E7D6822DB}|P47\\P47.vcxproj|C:\\Users\\abual\\source\\repos\\ConsoleApplication1\\P47\\P47.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{7E0CCA43-3C00-43EE-9F75-386E7D6822DB}|P47\\P47.vcxproj|solutionrelative:P47\\P47.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6E138673-D32A-4A91-98E6-12100FE3288A}|P44\\P44.vcxproj|C:\\Users\\abual\\source\\repos\\ConsoleApplication1\\P44\\P44.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{6E138673-D32A-4A91-98E6-12100FE3288A}|P44\\P44.vcxproj|solutionrelative:P44\\P44.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{03220558-2C53-4DCF-A84B-6544BA049EFA}|P43\\P43.vcxproj|C:\\Users\\abual\\source\\repos\\ConsoleApplication1\\P43\\P43.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{03220558-2C53-4DCF-A84B-6544BA049EFA}|P43\\P43.vcxproj|solutionrelative:P43\\P43.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EDD7A5C2-A1BA-41FD-818B-110B83C06391}|P42\\P42.vcxproj|C:\\Users\\abual\\source\\repos\\ConsoleApplication1\\P42\\P42.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{EDD7A5C2-A1BA-41FD-818B-110B83C06391}|P42\\P42.vcxproj|solutionrelative:P42\\P42.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F2C308C6-2A1C-4A8F-BA4D-6308B38EB99B}|P39\\P39.vcxproj|C:\\Users\\abual\\source\\repos\\ConsoleApplication1\\P39\\P39.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{F2C308C6-2A1C-4A8F-BA4D-6308B38EB99B}|P39\\P39.vcxproj|solutionrelative:P39\\P39.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D1AEFD8D-88E3-4935-A884-B2532917AF49}|P41\\P41.vcxproj|C:\\Users\\abual\\source\\repos\\ConsoleApplication1\\P41\\P41.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{D1AEFD8D-88E3-4935-A884-B2532917AF49}|P41\\P41.vcxproj|solutionrelative:P41\\P41.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EB390D75-231A-4082-AD57-CEFC683DC7C9}|P40\\P40.vcxproj|C:\\Users\\abual\\source\\repos\\ConsoleApplication1\\P40\\P40.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{EB390D75-231A-4082-AD57-CEFC683DC7C9}|P40\\P40.vcxproj|solutionrelative:P40\\P40.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B96FEACB-E342-4785-A898-724D766630E3}|P38\\P38.vcxproj|C:\\Users\\abual\\source\\repos\\ConsoleApplication1\\P38\\P38.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{B96FEACB-E342-4785-A898-724D766630E3}|P38\\P38.vcxproj|solutionrelative:P38\\P38.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{44DAED3F-85A1-4D24-B194-C999FF17F7B6}|P37\\P37.vcxproj|C:\\Users\\abual\\source\\repos\\ConsoleApplication1\\P37\\P37.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{44DAED3F-85A1-4D24-B194-C999FF17F7B6}|P37\\P37.vcxproj|solutionrelative:P37\\P37.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7B197E96-B888-4B85-B0F3-13C26E563A32}|ConsoleApplication3\\ConsoleApplication3.vcxproj|C:\\Users\\abual\\source\\repos\\ConsoleApplication1\\ConsoleApplication3\\P36.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{7B197E96-B888-4B85-B0F3-13C26E563A32}|ConsoleApplication3\\ConsoleApplication3.vcxproj|solutionrelative:ConsoleApplication3\\P36.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{67CD0380-6EFF-489B-98F4-5AC7AD7B6229}|P35\\P35.vcxproj|C:\\Users\\abual\\source\\repos\\ConsoleApplication1\\P35\\P35.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{67CD0380-6EFF-489B-98F4-5AC7AD7B6229}|P35\\P35.vcxproj|solutionrelative:P35\\P35.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{85266B78-47F2-4D64-98E5-84D207A9E820}|P34\\P34.vcxproj|C:\\Users\\abual\\source\\repos\\ConsoleApplication1\\P34\\P34.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{85266B78-47F2-4D64-98E5-84D207A9E820}|P34\\P34.vcxproj|solutionrelative:P34\\P34.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D507EC1D-83A6-40BC-A093-155CB29E9F77}|P30\\P30.vcxproj|C:\\Users\\abual\\source\\repos\\ConsoleApplication1\\P30\\P30.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{D507EC1D-83A6-40BC-A093-155CB29E9F77}|P30\\P30.vcxproj|solutionrelative:P30\\P30.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9FFBFBDF-768F-442B-84BF-27ED6CB7AA36}|P31\\P31.vcxproj|C:\\Users\\abual\\source\\repos\\ConsoleApplication1\\P31\\P31.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{9FFBFBDF-768F-442B-84BF-27ED6CB7AA36}|P31\\P31.vcxproj|solutionrelative:P31\\P31.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C0C58574-7DCA-4283-BACA-3F641A9D7FA1}|P32\\P32.vcxproj|C:\\Users\\abual\\source\\repos\\ConsoleApplication1\\P32\\P32.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{C0C58574-7DCA-4283-BACA-3F641A9D7FA1}|P32\\P32.vcxproj|solutionrelative:P32\\P32.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C6A5B31D-7A5E-4330-8FE4-D60DCCBB6448}|P33\\P33.vcxproj|C:\\Users\\abual\\source\\repos\\ConsoleApplication1\\P33\\P33.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{C6A5B31D-7A5E-4330-8FE4-D60DCCBB6448}|P33\\P33.vcxproj|solutionrelative:P33\\P33.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3B174A9D-D928-46EE-A7A0-3A8290640625}|P29\\P29.vcxproj|C:\\Users\\abual\\source\\repos\\ConsoleApplication1\\P29\\P29.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{3B174A9D-D928-46EE-A7A0-3A8290640625}|P29\\P29.vcxproj|solutionrelative:P29\\P29.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Project_2.cpp",
+              "DocumentMoniker": "C:\\Users\\abual\\source\\repos\\ConsoleApplication1\\Project_2\\Project_2.cpp",
+              "RelativeDocumentMoniker": "Project_2\\Project_2.cpp",
+              "ToolTip": "C:\\Users\\abual\\source\\repos\\ConsoleApplication1\\Project_2\\Project_2.cpp",
+              "RelativeToolTip": "Project_2\\Project_2.cpp",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAEwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-03-27T08:02:42.346Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Project_1.cpp",
+              "DocumentMoniker": "C:\\Users\\abual\\source\\repos\\ConsoleApplication1\\Project_1\\Project_1.cpp",
+              "RelativeDocumentMoniker": "Project_1\\Project_1.cpp",
+              "ToolTip": "C:\\Users\\abual\\source\\repos\\ConsoleApplication1\\Project_1\\Project_1.cpp",
+              "RelativeToolTip": "Project_1\\Project_1.cpp",
+              "ViewState": "AgIAAEsAAAAAAAAAAAAAABAAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-03-26T08:54:54.364Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "P47.cpp",
+              "DocumentMoniker": "C:\\Users\\abual\\source\\repos\\ConsoleApplication1\\P47\\P47.cpp",
+              "RelativeDocumentMoniker": "P47\\P47.cpp",
+              "ToolTip": "C:\\Users\\abual\\source\\repos\\ConsoleApplication1\\P47\\P47.cpp",
+              "RelativeToolTip": "P47\\P47.cpp",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAD8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-03-24T10:22:32.662Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "P46.cpp",
+              "DocumentMoniker": "C:\\Users\\abual\\source\\repos\\ConsoleApplication1\\P46\\P46.cpp",
+              "RelativeDocumentMoniker": "P46\\P46.cpp",
+              "ToolTip": "C:\\Users\\abual\\source\\repos\\ConsoleApplication1\\P46\\P46.cpp",
+              "RelativeToolTip": "P46\\P46.cpp",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAB0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-03-24T06:41:54.4Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "P45.cpp",
+              "DocumentMoniker": "C:\\Users\\abual\\source\\repos\\ConsoleApplication1\\P45\\P45.cpp",
+              "RelativeDocumentMoniker": "P45\\P45.cpp",
+              "ToolTip": "C:\\Users\\abual\\source\\repos\\ConsoleApplication1\\P45\\P45.cpp",
+              "RelativeToolTip": "P45\\P45.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-03-24T06:38:53.229Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "P44.cpp",
+              "DocumentMoniker": "C:\\Users\\abual\\source\\repos\\ConsoleApplication1\\P44\\P44.cpp",
+              "RelativeDocumentMoniker": "P44\\P44.cpp",
+              "ToolTip": "C:\\Users\\abual\\source\\repos\\ConsoleApplication1\\P44\\P44.cpp",
+              "RelativeToolTip": "P44\\P44.cpp",
+              "ViewState": "AgIAADEAAAAAAAAAAAAAAD8AAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-03-24T06:28:57.988Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "P43.cpp",
+              "DocumentMoniker": "C:\\Users\\abual\\source\\repos\\ConsoleApplication1\\P43\\P43.cpp",
+              "RelativeDocumentMoniker": "P43\\P43.cpp",
+              "ToolTip": "C:\\Users\\abual\\source\\repos\\ConsoleApplication1\\P43\\P43.cpp",
+              "RelativeToolTip": "P43\\P43.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADEAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-03-24T06:26:43.421Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "P42.cpp",
+              "DocumentMoniker": "C:\\Users\\abual\\source\\repos\\ConsoleApplication1\\P42\\P42.cpp",
+              "RelativeDocumentMoniker": "P42\\P42.cpp",
+              "ToolTip": "C:\\Users\\abual\\source\\repos\\ConsoleApplication1\\P42\\P42.cpp",
+              "RelativeToolTip": "P42\\P42.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEYAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-03-24T06:19:54.202Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "P41.cpp",
+              "DocumentMoniker": "C:\\Users\\abual\\source\\repos\\ConsoleApplication1\\P41\\P41.cpp",
+              "RelativeDocumentMoniker": "P41\\P41.cpp",
+              "ToolTip": "C:\\Users\\abual\\source\\repos\\ConsoleApplication1\\P41\\P41.cpp",
+              "RelativeToolTip": "P41\\P41.cpp",
+              "ViewState": "AgIAAB4AAAAAAAAAAAAAADQAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-03-24T05:32:56.23Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "P40.cpp",
+              "DocumentMoniker": "C:\\Users\\abual\\source\\repos\\ConsoleApplication1\\P40\\P40.cpp",
+              "RelativeDocumentMoniker": "P40\\P40.cpp",
+              "ToolTip": "C:\\Users\\abual\\source\\repos\\ConsoleApplication1\\P40\\P40.cpp",
+              "RelativeToolTip": "P40\\P40.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-03-23T12:13:27.94Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "P39.cpp",
+              "DocumentMoniker": "C:\\Users\\abual\\source\\repos\\ConsoleApplication1\\P39\\P39.cpp",
+              "RelativeDocumentMoniker": "P39\\P39.cpp",
+              "ToolTip": "C:\\Users\\abual\\source\\repos\\ConsoleApplication1\\P39\\P39.cpp",
+              "RelativeToolTip": "P39\\P39.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEoAAAA5AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-03-23T12:04:46.312Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "P38.cpp",
+              "DocumentMoniker": "C:\\Users\\abual\\source\\repos\\ConsoleApplication1\\P38\\P38.cpp",
+              "RelativeDocumentMoniker": "P38\\P38.cpp",
+              "ToolTip": "C:\\Users\\abual\\source\\repos\\ConsoleApplication1\\P38\\P38.cpp",
+              "RelativeToolTip": "P38\\P38.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACcAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-03-23T11:52:04.946Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "P37.cpp",
+              "DocumentMoniker": "C:\\Users\\abual\\source\\repos\\ConsoleApplication1\\P37\\P37.cpp",
+              "RelativeDocumentMoniker": "P37\\P37.cpp",
+              "ToolTip": "C:\\Users\\abual\\source\\repos\\ConsoleApplication1\\P37\\P37.cpp",
+              "RelativeToolTip": "P37\\P37.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADYAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-03-23T11:41:44.415Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "P36.cpp",
+              "DocumentMoniker": "C:\\Users\\abual\\source\\repos\\ConsoleApplication1\\ConsoleApplication3\\P36.cpp",
+              "RelativeDocumentMoniker": "ConsoleApplication3\\P36.cpp",
+              "ToolTip": "C:\\Users\\abual\\source\\repos\\ConsoleApplication1\\ConsoleApplication3\\P36.cpp",
+              "RelativeToolTip": "ConsoleApplication3\\P36.cpp",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-03-23T11:11:41.268Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "P35.cpp",
+              "DocumentMoniker": "C:\\Users\\abual\\source\\repos\\ConsoleApplication1\\P35\\P35.cpp",
+              "RelativeDocumentMoniker": "P35\\P35.cpp",
+              "ToolTip": "C:\\Users\\abual\\source\\repos\\ConsoleApplication1\\P35\\P35.cpp",
+              "RelativeToolTip": "P35\\P35.cpp",
+              "ViewState": "AgIAAC4AAAAAAAAAAAAAADwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-03-23T10:16:11.681Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "P34.cpp",
+              "DocumentMoniker": "C:\\Users\\abual\\source\\repos\\ConsoleApplication1\\P34\\P34.cpp",
+              "RelativeDocumentMoniker": "P34\\P34.cpp",
+              "ToolTip": "C:\\Users\\abual\\source\\repos\\ConsoleApplication1\\P34\\P34.cpp",
+              "RelativeToolTip": "P34\\P34.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-03-23T09:48:16.617Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "P33.cpp",
+              "DocumentMoniker": "C:\\Users\\abual\\source\\repos\\ConsoleApplication1\\P33\\P33.cpp",
+              "RelativeDocumentMoniker": "P33\\P33.cpp",
+              "ToolTip": "C:\\Users\\abual\\source\\repos\\ConsoleApplication1\\P33\\P33.cpp",
+              "RelativeToolTip": "P33\\P33.cpp",
+              "ViewState": "AgIAAB4AAAAAAAAAAAAAADMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-03-23T09:33:41.122Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "P32.cpp",
+              "DocumentMoniker": "C:\\Users\\abual\\source\\repos\\ConsoleApplication1\\P32\\P32.cpp",
+              "RelativeDocumentMoniker": "P32\\P32.cpp",
+              "ToolTip": "C:\\Users\\abual\\source\\repos\\ConsoleApplication1\\P32\\P32.cpp",
+              "RelativeToolTip": "P32\\P32.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-03-23T09:06:21.57Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "P31.cpp",
+              "DocumentMoniker": "C:\\Users\\abual\\source\\repos\\ConsoleApplication1\\P31\\P31.cpp",
+              "RelativeDocumentMoniker": "P31\\P31.cpp",
+              "ToolTip": "C:\\Users\\abual\\source\\repos\\ConsoleApplication1\\P31\\P31.cpp",
+              "RelativeToolTip": "P31\\P31.cpp",
+              "ViewState": "AgIAABUAAAAAAAAAAAAAACEAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-03-23T05:55:52.396Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "P30.cpp",
+              "DocumentMoniker": "C:\\Users\\abual\\source\\repos\\ConsoleApplication1\\P30\\P30.cpp",
+              "RelativeDocumentMoniker": "P30\\P30.cpp",
+              "ToolTip": "C:\\Users\\abual\\source\\repos\\ConsoleApplication1\\P30\\P30.cpp",
+              "RelativeToolTip": "P30\\P30.cpp",
+              "ViewState": "AgIAADwAAAAAAAAAAAAAAE4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-03-23T05:42:19.137Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "P29.cpp",
+              "DocumentMoniker": "C:\\Users\\abual\\source\\repos\\ConsoleApplication1\\P29\\P29.cpp",
+              "RelativeDocumentMoniker": "P29\\P29.cpp",
+              "ToolTip": "C:\\Users\\abual\\source\\repos\\ConsoleApplication1\\P29\\P29.cpp",
+              "RelativeToolTip": "P29\\P29.cpp",
+              "ViewState": "AgIAAE4AAAAAAAAAAAAAAEoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-03-23T04:56:24.077Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
